@@ -31,13 +31,25 @@ const PortfolioMarquee = () => {
     }
   };
 
-  if (wallPhotos.length === 0) {
-    return null;
-  }
-
   return (
     <div className="relative py-8" data-testid="portfolio-marquee">
       <h3 className="text-3xl font-heading text-center mb-6 text-foreground">Our Wall</h3>
+      
+      {wallPhotos.length === 0 ? (
+        <div className="text-center py-12">
+          <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-gold/10 mb-4">
+            <svg className="w-10 h-10 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <p className="text-foreground/60 font-body text-lg">
+            Our portfolio showcase is coming soon!
+          </p>
+          <p className="text-foreground/40 font-body text-sm mt-2">
+            Check back later to see our beautiful collection
+          </p>
+        </div>
+      ) : (
       
       <div className="relative group">
         <button
