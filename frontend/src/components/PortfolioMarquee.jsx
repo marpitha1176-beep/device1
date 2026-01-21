@@ -93,6 +93,7 @@ const PortfolioMarquee = () => {
           ))}
         </div>
       </div>
+      )}
 
       <style jsx>{`
         .scrollbar-hide::-webkit-scrollbar {
